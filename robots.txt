@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://haiku.wordsshots.com/sitemap.xml

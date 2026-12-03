@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<!--HAIKU:BASE--><base href="../"><!--/HAIKU:BASE-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="haiku-paths" content="on">
+<!--HAIKU:HEAD-->
+<title>HAIKU № 016</title>
+<meta name="description" content="Шукав «знак згори»… / Дорожній знак. / Стояти — дорого.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HAIKU">
+<meta property="og:title" content="HAIKU № 016">
+<meta property="og:description" content="Шукав «знак згори»… / Дорожній знак. / Стояти — дорого.">
+<meta property="og:url" content="https://haiku.wordsshots.com/016/">
+<link rel="canonical" href="https://haiku.wordsshots.com/016/">
+<meta property="og:image" content="https://haiku.wordsshots.com/img/016-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!--/HAIKU:HEAD-->
+<link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="./" data-go="home" aria-label="HAIKU">
+    <svg class="brand__logo" viewBox="0 0 226 36" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="5">
+        <path d="M3 1v34M27 1v34M3 18h24"/>
+        <path d="M54 35 68.5 3 83 35" stroke-linejoin="miter" stroke-miterlimit="8"/>
+        <path d="M111 1v34"/>
+        <path d="M141 1v34M164 1 142.5 19.5M149.5 14 166 35"/>
+        <path d="M194 1v20.5a12.5 12.5 0 0 0 25 0V1"/>
+      </g>
+      <circle class="brand__dot" cx="68.5" cy="29.5" r="3.2"/>
+    </svg>
+    <span class="brand__tag" data-i18n="tagline">поетична галерея</span>
+  </a>
+
+  <nav class="menu" aria-label="Меню">
+    <a href="#gallery" data-go="gallery" data-i18n="gallery">Галерея</a>
+    <button type="button" id="random-btn" data-i18n="random">Випадкове хайку</button>
+    <a href="#about" data-go="about" data-i18n="about">Про автора</a>
+    <a href="#donate" data-go="donate" data-i18n="donate">Підтримати</a>
+    <span class="menu__sep" aria-hidden="true"></span>
+    <span class="lang" role="group" aria-label="Мова / Language">
+      <button type="button" data-lang="ua" aria-pressed="true">UA</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </span>
+  </nav>
+</header>
+
+<main>
+  <!-- Головна: слайдер, одне хайку на екран -->
+  <section class="view view--home" id="view-home" aria-roledescription="carousel">
+    <div class="slider" id="slider" tabindex="0"></div>
+    <button class="arrow arrow--prev" id="prev" type="button" aria-label="Попереднє хайку">
+      <svg viewBox="0 0 26 44" aria-hidden="true"><path d="M23 2 4 22l19 20"/></svg>
+    </button>
+    <button class="arrow arrow--next" id="next" type="button" aria-label="Наступне хайку">
+      <svg viewBox="0 0 26 44" aria-hidden="true"><path d="M3 2l19 20L3 42"/></svg>
+    </button>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <!-- Галерея: сітка всіх робіт -->
+  <section class="view view--page" id="view-gallery" hidden>
+    <div class="page">
+      <h1 class="page__title" data-i18n="gallery">Галерея</h1>
+      <div class="grid" id="grid"></div>
+      <p class="page__foot" data-i18n="foot">© 2026 Мандрівник. Усі права збережено.</p>
+    </div>
+  </section>
+
+  <!-- Про автора -->
+  <section class="view view--page" id="view-about" hidden>
+    <div class="page page--narrow">
+      <h1 class="page__title" data-i18n="about">Про автора</h1>
+      <div class="page__body" data-i18n-html="aboutHtml"><p>Я українець, юрист. Люблю технології, фотографію, музику, класичні вірші та хайку...</p><p>Зараз служу у ЗСУ. Мистецтво тут додає мені сил та витримки.</p><p>Ділитися творчістю вирішив тоді, коли зрозумів, що немає ніякого сенсу тримати все в собі.</p><p>Тут мої хайку й малюнки до них. Мої тексти звучать і в піснях. У моєму музичному проєкті Pipewave виходить альбом «Хвиля». Знайти просто: наберіть Pipewave у пошуку Spotify, Apple Music, YouTube Music, Deezer чи будь-якого іншого стрімінгу, яким користуєтесь. Або одразу за посиланнями: <a href="https://open.spotify.com/artist/3G5NlQvoBkcvka12Nkv9hd" target="_blank" rel="noopener">Spotify</a> і <a href="https://www.youtube.com/@Pipewavemusic" target="_blank" rel="noopener">YouTube</a>.</p></div>
+      <p class="page__foot" data-i18n="foot">© 2026 Мандрівник. Усі права збережено.</p>
+    </div>
+  </section>
+
+  <!-- Підтримати автора: банка Monobank і криптогаманці -->
+  <section class="view view--page" id="view-donate" hidden>
+    <div class="page page--wallets">
+      <h1 class="page__title" data-i18n="donateTitle">Підтримати автора</h1>
+      <p class="page__text" data-i18n="donateText">Якщо ці хайку вам відгукнулись, автора можна підтримати.</p>
+      <div class="wallets">
+        <div class="wallet">
+          <p class="wallet__coin">Monobank <span data-i18n="jar">банка</span></p>
+          <p class="wallet__net wallet__net--wrap"><b data-i18n="jarNet">Карткою будь-якого банку</b></p>
+          <img class="wallet__qr" src="img/qr-mono.svg" alt="QR: https://send.monobank.ua/jar/9AbfYpduLX" width="148" height="148" loading="lazy">
+          <code class="wallet__addr">send.monobank.ua/jar/9AbfYpduLX</code>
+          <a class="wallet__copy" href="https://send.monobank.ua/jar/9AbfYpduLX" target="_blank" rel="noopener" data-i18n="open">Відкрити</a>
+        </div>
+        <div class="wallet">
+          <p class="wallet__coin">Bitcoin <span>BTC</span></p>
+          <p class="wallet__net"><span data-i18n="net">Мережа</span>: <b>Bitcoin</b></p>
+          <img class="wallet__qr" src="img/qr-btc.svg" alt="QR: 1K7zV2ka9A89LTYgTtrV36ubvBuesg2N2b" width="148" height="148" loading="lazy">
+          <code class="wallet__addr">1K7zV2ka9A89LTYgTtrV36ubvBuesg2N2b</code>
+          <button class="wallet__copy" type="button" data-copy="1K7zV2ka9A89LTYgTtrV36ubvBuesg2N2b" data-i18n="copy">Копіювати</button>
+        </div>
+        <div class="wallet">
+          <p class="wallet__coin">Ethereum <span>ETH</span></p>
+          <p class="wallet__net"><span data-i18n="net">Мережа</span>: <b>Ethereum (ERC-20)</b></p>
+          <img class="wallet__qr" src="img/qr-eth.svg" alt="QR: 0x4d8640423a4c8f6f874223b041f0427da4eb2810" width="148" height="148" loading="lazy">
+          <code class="wallet__addr">0x4d8640423a4c8f6f874223b041f0427da4eb2810</code>
+          <button class="wallet__copy" type="button" data-copy="0x4d8640423a4c8f6f874223b041f0427da4eb2810" data-i18n="copy">Копіювати</button>
+        </div>
+        <div class="wallet">
+          <p class="wallet__coin">Tether <span>USDT</span></p>
+          <p class="wallet__net"><span data-i18n="net">Мережа</span>: <b>TRON (TRC-20)</b></p>
+          <img class="wallet__qr" src="img/qr-usdt-trc20.svg" alt="QR: TFoZ6h6aNqimqCQMjJMeQYTjRMxN3Xs75G" width="148" height="148" loading="lazy">
+          <code class="wallet__addr">TFoZ6h6aNqimqCQMjJMeQYTjRMxN3Xs75G</code>
+          <button class="wallet__copy" type="button" data-copy="TFoZ6h6aNqimqCQMjJMeQYTjRMxN3Xs75G" data-i18n="copy">Копіювати</button>
+        </div>
+        <div class="wallet">
+          <p class="wallet__coin">Tether <span>USDT</span></p>
+          <p class="wallet__net"><span data-i18n="net">Мережа</span>: <b>Ethereum (ERC-20)</b></p>
+          <img class="wallet__qr" src="img/qr-usdt-erc20.svg" alt="QR: 0x4d8640423a4c8f6f874223b041f0427da4eb2810" width="148" height="148" loading="lazy">
+          <code class="wallet__addr">0x4d8640423a4c8f6f874223b041f0427da4eb2810</code>
+          <button class="wallet__copy" type="button" data-copy="0x4d8640423a4c8f6f874223b041f0427da4eb2810" data-i18n="copy">Копіювати</button>
+        </div>
+      </div>
+      <p class="page__foot" data-i18n="foot">© 2026 Мандрівник. Усі права збережено.</p>
+    </div>
+  </section>
+</main>
+
+<script src="js/haiku-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

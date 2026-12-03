@@ -1,0 +1,605 @@
+{
+  "last": 30,
+  "works": [
+    {
+      "id": "001",
+      "ua": [
+        "Нічого не бачить —",
+        "Хоча й поруч!",
+        "Стрілка робить коло."
+      ],
+      "en": [
+        "Still can’t see —",
+        "right beside it.",
+        "The clock hand turns."
+      ],
+      "added": "2026-12-01",
+      "img": "img/001.webp",
+      "thumb": "img/001-s.webp",
+      "og": "img/001-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "left"
+    },
+    {
+      "id": "002",
+      "ua": [
+        "Сніжинка на розі.",
+        "Я йду швидко —",
+        "не дивитимусь, хто помре."
+      ],
+      "en": [
+        "Snowflake on the rose.",
+        "I walk away fast —",
+        "not to watch what will die."
+      ],
+      "added": "2026-12-01",
+      "img": "img/002.webp",
+      "thumb": "img/002-s.webp",
+      "og": "img/002-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "003",
+      "ua": [
+        "Ранкове дзеркало.",
+        "Радість і сум — дві маски.",
+        "Рука тягнеться."
+      ],
+      "en": [
+        "Morning mirror.",
+        "Joy and sorrow — two masks.",
+        "A hand reaches."
+      ],
+      "added": "2026-12-01",
+      "img": "img/003.webp",
+      "thumb": "img/003-s.webp",
+      "og": "img/003-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "004",
+      "ua": [
+        "Ніж наточив.",
+        "Гострий, як мить.",
+        "Життя тонка межа."
+      ],
+      "en": [
+        "Sharpened the knife.",
+        "Sharp as a blink —",
+        "life’s thin edge."
+      ],
+      "added": "2026-12-01",
+      "img": "img/004.webp",
+      "thumb": "img/004-s.webp",
+      "og": "img/004-og.jpg",
+      "w": 1671,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "005",
+      "ua": [
+        "Де усі мухи взимку?",
+        "Тут лише одна…",
+        "Тримайся."
+      ],
+      "en": [
+        "Where are all the flies in winter?",
+        "There is just one.",
+        "Hang on."
+      ],
+      "added": "2026-12-01",
+      "img": "img/005.webp",
+      "thumb": "img/005-s.webp",
+      "og": "img/005-og.jpg",
+      "w": 1670,
+      "h": 942,
+      "textSide": "right"
+    },
+    {
+      "id": "006",
+      "ua": [
+        "Жовтий лист прилип до колеса.",
+        "Більше — ніяких вагань.",
+        "Дорога попереду…"
+      ],
+      "en": [
+        "A yellow leaf clings to the wheel.",
+        "No more wavering.",
+        "The road ahead…"
+      ],
+      "added": "2026-12-01",
+      "img": "img/006.webp",
+      "thumb": "img/006-s.webp",
+      "og": "img/006-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "007",
+      "ua": [
+        "Тільки хмари навколо.",
+        "Небо синє за ними.",
+        "О — увімкнули світло."
+      ],
+      "en": [
+        "Only clouds around.",
+        "Blue sky behind them.",
+        "Oh — the electricity’s back."
+      ],
+      "added": "2026-12-01",
+      "img": "img/007.webp",
+      "thumb": "img/007-s.webp",
+      "og": "img/007-og.jpg",
+      "w": 1663,
+      "h": 932,
+      "textSide": "left"
+    },
+    {
+      "id": "008",
+      "ua": [
+        "Де ж позабута радість?",
+        "Настирливий у двері стук.",
+        "Відчиняй."
+      ],
+      "en": [
+        "Where’s my forgotten joy?",
+        "An insistent knock at the door.",
+        "Open up."
+      ],
+      "added": "2026-12-01",
+      "img": "img/008.webp",
+      "thumb": "img/008-s.webp",
+      "og": "img/008-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "009",
+      "ua": [
+        "Кілька кроків додому.",
+        "Та дороги не видно —",
+        "зимовий туман."
+      ],
+      "en": [
+        "A few steps from home.",
+        "The road is hidden —",
+        "winter fog."
+      ],
+      "added": "2026-12-01",
+      "img": "img/009.webp",
+      "thumb": "img/009-s.webp",
+      "og": "img/009-og.jpg",
+      "w": 1536,
+      "h": 1024,
+      "textSide": "right"
+    },
+    {
+      "id": "010",
+      "ua": [
+        "Свічок багато.",
+        "Людей мало.",
+        "Двері храму важкі."
+      ],
+      "en": [
+        "Many candles.",
+        "Few people.",
+        "The temple doors — heavy."
+      ],
+      "added": "2026-12-01",
+      "img": "img/010.webp",
+      "thumb": "img/010-s.webp",
+      "og": "img/010-og.jpg",
+      "w": 1536,
+      "h": 1024,
+      "textSide": "right"
+    },
+    {
+      "id": "011",
+      "ua": [
+        "Дрова в каміні тріщать.",
+        "Серце палає вогнем.",
+        "Ходики відміряють час."
+      ],
+      "en": [
+        "Logs crackle in the hearth.",
+        "At the heart — fire.",
+        "The pendulum clock ticks on."
+      ],
+      "added": "2026-12-01",
+      "img": "img/011.webp",
+      "thumb": "img/011-s.webp",
+      "og": "img/011-og.jpg",
+      "w": 1536,
+      "h": 1024,
+      "textSide": "right"
+    },
+    {
+      "id": "012",
+      "ua": [
+        "Ширококутний об’єктив",
+        "не вхопить цілий світ.",
+        "Клац — зберіг шматочок."
+      ],
+      "en": [
+        "Wide-angle lens —",
+        "can’t frame the world.",
+        "Click — caught a piece."
+      ],
+      "added": "2026-12-01",
+      "img": "img/012.webp",
+      "thumb": "img/012-s.webp",
+      "og": "img/012-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "013",
+      "ua": [
+        "Голодно взимку.",
+        "Зернятко вмерзло в пісок.",
+        "Несмачне голубине життя."
+      ],
+      "en": [
+        "Winter’s hunger.",
+        "Just one seed is frozen in the sand.",
+        "A pigeon’s life tastes bland."
+      ],
+      "added": "2026-12-01",
+      "img": "img/013.webp",
+      "thumb": "img/013-s.webp",
+      "og": "img/013-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "014",
+      "ua": [
+        "Похмуре зимове небо.",
+        "Тіні вкрало у людей —",
+        "і сонце."
+      ],
+      "en": [
+        "Gloomy winter sky.",
+        "It stole people’s shadows —",
+        "and the sun."
+      ],
+      "added": "2026-12-01",
+      "img": "img/014.webp",
+      "thumb": "img/014-s.webp",
+      "og": "img/014-og.jpg",
+      "w": 1671,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "015",
+      "ua": [
+        "Розчавлений тюбик фарби —",
+        "мазок на асфальті.",
+        "Не все вдалось."
+      ],
+      "en": [
+        "Crushed paint tube —",
+        "a brushstroke on the asphalt.",
+        "Not as imagined."
+      ],
+      "added": "2026-12-01",
+      "img": "img/015.webp",
+      "thumb": "img/015-s.webp",
+      "og": "img/015-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "016",
+      "ua": [
+        "Шукав «знак згори»…",
+        "Дорожній знак.",
+        "Стояти — дорого."
+      ],
+      "en": [
+        "Searched for “a sign from above.”",
+        "A road sign:",
+        "standing still — expensive."
+      ],
+      "added": "2026-12-01",
+      "img": "img/016.webp",
+      "thumb": "img/016-s.webp",
+      "og": "img/016-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "017",
+      "ua": [
+        "Світло вимкнули.",
+        "Всі замовкли в кафе —",
+        "ховають коштовні слова."
+      ],
+      "en": [
+        "Lights out.",
+        "In the café, everyone is quiet —",
+        "hiding precious words."
+      ],
+      "added": "2026-12-01",
+      "img": "img/017.webp",
+      "thumb": "img/017-s.webp",
+      "og": "img/017-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "018",
+      "ua": [
+        "Плинуть одна до одної",
+        "сніжинки на гілці.",
+        "Дожити б до свят."
+      ],
+      "en": [
+        "Nestling close —",
+        "snowflakes on a branch.",
+        "If we last till the holidays."
+      ],
+      "added": "2026-12-01",
+      "img": "img/018.webp",
+      "thumb": "img/018-s.webp",
+      "og": "img/018-og.jpg",
+      "w": 1670,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "019",
+      "ua": [
+        "Обмерзла гілка.",
+        "На ній оголошення:",
+        "«Зростай, бізнесе, зростай!»"
+      ],
+      "en": [
+        "Frosted branch.",
+        "On it, an ad:",
+        "“Grow, business, grow!”"
+      ],
+      "added": "2026-12-01",
+      "img": "img/019.webp",
+      "thumb": "img/019-s.webp",
+      "og": "img/019-og.jpg",
+      "w": 1536,
+      "h": 1024,
+      "textSide": "right"
+    },
+    {
+      "id": "020",
+      "ua": [
+        "Сніжний вітер.",
+        "Складно дихати.",
+        "Білий шум."
+      ],
+      "en": [
+        "Snow wind.",
+        "Breathing is hard.",
+        "White noise."
+      ],
+      "added": "2026-12-01",
+      "img": "img/020.webp",
+      "thumb": "img/020-s.webp",
+      "og": "img/020-og.jpg",
+      "w": 1671,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "021",
+      "ua": [
+        "ШІ парадокс —",
+        "все ще говорить...",
+        "Коли допомога?"
+      ],
+      "en": [
+        "AI paradox —",
+        "still talking…",
+        "Wen help?"
+      ],
+      "added": "2026-12-02",
+      "img": "img/021.webp",
+      "thumb": "img/021-s.webp",
+      "og": "img/021-og.jpg",
+      "w": 1671,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "022",
+      "ua": [
+        "На пил злословлять дарма.",
+        "Лежить собі.",
+        "Як кожен із нас."
+      ],
+      "en": [
+        "Dust gets blamed",
+        "for nothing.",
+        "Lying there — like us."
+      ],
+      "added": "2026-12-02",
+      "img": "img/022.webp",
+      "thumb": "img/022-s.webp",
+      "og": "img/022-og.jpg",
+      "w": 1670,
+      "h": 942,
+      "textSide": "right"
+    },
+    {
+      "id": "023",
+      "ua": [
+        "Пітьму сплячого міста",
+        "розрізало світло фар.",
+        "Встигнемо."
+      ],
+      "en": [
+        "Sleeping city —",
+        "headlights cut the dark.",
+        "We’ll be in time."
+      ],
+      "added": "2026-12-02",
+      "img": "img/023.webp",
+      "thumb": "img/023-s.webp",
+      "og": "img/023-og.jpg",
+      "w": 1700,
+      "h": 925,
+      "textSide": "left"
+    },
+    {
+      "id": "024",
+      "ua": [
+        "Три светри розпростерли обійми",
+        "на балконі.",
+        "Другий поверх."
+      ],
+      "en": [
+        "Three sweaters —",
+        "arms reaching out",
+        "on a balcony, second floor."
+      ],
+      "added": "2026-12-02",
+      "img": "img/024.webp",
+      "thumb": "img/024-s.webp",
+      "og": "img/024-og.jpg",
+      "w": 1700,
+      "h": 925,
+      "textSide": "left"
+    },
+    {
+      "id": "025",
+      "ua": [
+        "Майський град.",
+        "Стукіт у шибку —",
+        "йдемо з вітром?"
+      ],
+      "en": [
+        "May hail.",
+        "Tapping at the window —",
+        "do we go with the wind?"
+      ],
+      "added": "2026-12-02",
+      "img": "img/025.webp",
+      "thumb": "img/025-s.webp",
+      "og": "img/025-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "right"
+    },
+    {
+      "id": "026",
+      "ua": [
+        "Нема двох однакових сніжинок.",
+        "Нема двох різних крапель.",
+        "З-під стріхи капіж."
+      ],
+      "en": [
+        "No two snowflakes alike.",
+        "No two drops differ.",
+        "From the eaves, dripping."
+      ],
+      "added": "2026-12-02",
+      "img": "img/026.webp",
+      "thumb": "img/026-s.webp",
+      "og": "img/026-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "left"
+    },
+    {
+      "id": "027",
+      "ua": [
+        "Сонце плавить асфальт.",
+        "Ворон махає крилами —",
+        "хоч якийсь вітерець."
+      ],
+      "en": [
+        "Sun melts asphalt.",
+        "A raven flaps its wings —",
+        "a little breeze at last."
+      ],
+      "added": "2026-12-02",
+      "img": "img/027.webp",
+      "thumb": "img/027-s.webp",
+      "og": "img/027-og.jpg",
+      "w": 1671,
+      "h": 941,
+      "textSide": "left"
+    },
+    {
+      "id": "028",
+      "ua": [
+        "Біла кішка кричить без кінця —",
+        "Навчилася у граків",
+        "не тримати нічого в собі."
+      ],
+      "en": [
+        "A white cat yowls endlessly.",
+        "She’s learned from the rooks",
+        "to keep nothing inside."
+      ],
+      "added": "2026-12-02",
+      "img": "img/028.webp",
+      "thumb": "img/028-s.webp",
+      "og": "img/028-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "left"
+    },
+    {
+      "id": "029",
+      "ua": [
+        "Калюжа під ковдрою криги —",
+        "тонкою й крихкою.",
+        "Листям так теж спокійніше."
+      ],
+      "en": [
+        "A puddle beneath a blanket of ice —",
+        "thin and fragile.",
+        "The leaves feel calmer too."
+      ],
+      "added": "2026-12-02",
+      "img": "img/029.webp",
+      "thumb": "img/029-s.webp",
+      "og": "img/029-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "left"
+    },
+    {
+      "id": "030",
+      "ua": [
+        "Клітка відкрита.",
+        "Але папуга не втече.",
+        "Рушив у вічний політ."
+      ],
+      "en": [
+        "The cage is open.",
+        "But the parrot won’t go away.",
+        "He’s flown into eternity."
+      ],
+      "added": "2026-12-03",
+      "img": "img/030.webp",
+      "thumb": "img/030-s.webp",
+      "og": "img/030-og.jpg",
+      "w": 1672,
+      "h": 941,
+      "textSide": "left"
+    }
+  ]
+}
