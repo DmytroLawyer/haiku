@@ -1,3 +1,3 @@
 # HAIKU. Поетична галерея
 
-https://haiku.wordsshots.com
+https://wordsshots.com
